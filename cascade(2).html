@@ -1,0 +1,172 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+
+a.page-link {
+            display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        a.page-link:hover {
+            text-decoration: underline;
+        }
+
+        .c{
+            display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        width: 400px;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        }
+
+        .go-home {
+           display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+}
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Cascade and Specificity</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+<a class="go-home" href="cascade(1).html">← Go Home</a>
+<body>
+      <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Inheritance</h3>
+                <br>
+                <p>In CSS, inheritance is the <b>mechanism</b> by which certain properties automatically pass down from a parent element to its child elements.</p><br>
+                <p>This behavior is a core part of the cascade and helps you write more efficient and maintainable stylesheets.</p>
+                <br><ol>
+        <li><h4>Inherited properties:</h4></li>
+        <p>These properties automatically apply their parent's computed value to their children unless explicitly overridden. Most properties related to text and typography are inherited, as it is desirable for text inside a container to have the same font and color</p>
+        <br>
+        <p><b>Examples:</b> color, font-family, font-size, font-weight, line-height, and text-align</p>
+         <br>
+
+         <li><h4>Non-inherited properties: </h4></li>
+         <p>These properties do not pass down to child elements. Instead, if no value is specified for a non-inherited property, the element uses its initial, default value</p>
+         <br>
+         <p><b>Examples:</b> background-color, border, margin, padding, width, and height</p>         
+         <br>
+        </ol>
+
+        <img class="c" src="D:\LMS\img\Screenshot (91).png">
+        </div>
+
+        <div class="intro-section">
+            <h3 style="color: #0073ff; font-family: Arial, sans-serif;">limportant rule</h3>
+            <br>        
+             <p>The !important rule in CSS is a keyword that gives a style declaration the highest possible priority, overriding any conflicting declarations for that property, regardless of specificity. It is used to force a specific style to be applied when other rules would otherwise take precedence</p>
+             <a class="learn-more" href="cascade(3).html">Learn More →</a>
+        
+        </div>
+        </div>
+        </body>
+        </html>

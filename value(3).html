@@ -1,0 +1,176 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+
+.go-home {
+           display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+}
+
+
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Values and Units</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+<a class="go-home" href="value(1).html">← Go Home</a>
+<body>
+      <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is Keyword Values?</h3>
+                br>
+         <p>Keyword values in CSS are literal, unquoted identifiers that a property accepts as a valid setting. They are among the simplest ways to define a value and are used for a wide range of purposes, from defining colors to controlling layout.</p>
+        <br>
+         <b>Predefined keywords</b>
+         <p>These keywords are defined for specific CSS properties and are often used to define standard settings or behaviors</p>
+         <br>
+         <b>
+         <b>Layout and positioning</b>
+         <br>
+         <br>
+         <p>display property: block, inline, flex, grid, none</p>
+         <p>position property: static, relative, absolute, fixed, sticky</p>
+        <p>text-align property: left, right, center, justify</p>
+        <p>float property: left, right, none</p>
+        </b>
+        <br>
+    </div>
+
+    <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is calc() function ?</h3>
+                <br>
+        <p>The calc() CSS function allows you to perform mathematical calculations to determine a CSS property's value dynamically.</p>
+        <p> It is especially useful for creating responsive designs by combining different units, such as percentages and pixels, in the same expression</p>
+        <br>
+        <h4>Syntax</h4>
+        <br>
+        <p>The calc() function takes a single mathematical expression as its parameter.<br>
+        <b>property: calc(expression);</b></p>
+        <br>
+        
+            <h4>Supported operators and rules</h4>
+            <br>
+            <ul>
+                <li><b>Addition (+) and subtraction (-): </b>Must be surrounded by whitespace. For example, calc(50% - 10px) is valid, while calc(50% -10px) is not.</li>
+                <li><b>Multiplication (*):</b> Does not require whitespace, but it is recommended for consistency. One of the operands must be a unitless number. For instance, calc(50px * 2) is valid, but calc(50px * 2px) is not</li>                
+                <li><b>Division (/):</b>The right-hand operand (the divisor) must be a unitless number. calc(100% / 3) is valid, but calc(100% / 50%) is not.</li>
+
+            </ul>
+            <br>
+            </div>
+
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is Custom Properties (CSS Variables)?</h3>
+                <br>
+        <p>Custom properties, also known as CSS variables, are user-defined values that can be reused throughout a stylesheet</p>
+        <p>They help reduce code repetition, make stylesheets more readable, and enable dynamic functionality like theming</p>
+        <p>Custom properties are a native feature of CSS and work directly in the browser, unlike preprocessor variables which require compilation</p>
+        <br>
+        <p><b>Custom properties are defined with a name that must start with two dashes (--), followed by a value</b></p>
+        <br>
+        </div>
+        </div>
+        </body>
+        </html>

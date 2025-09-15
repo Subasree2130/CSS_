@@ -1,0 +1,173 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+.container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+
+
+
+
+.h, .i {
+        display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        max-width: 100%;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+    .nav-links {
+        text-align: right;
+        margin-top: 20px;
+        margin-right: 20px;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #007BFF;
+        font-weight: bold;
+        margin-left: 15px;
+    }
+
+    .nav-links a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Syntax and Selectors</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+    <p class="nav-links">
+    <a class="go-home" href="syntax-pg3.html">← Go Back</a> |
+    <a class="next-page" href="Boxmodel(3).html">Go to Box Model →</a>
+</p>
+
+    <body>
+        <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Pseudo-elements</h3>
+                <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <li>A CSS pseudo-element is a keyword that is added to a selector to style a specific, abstract part of an element</li>
+                    <li>Unlike a regular element, a pseudo-element is not explicitly written in the HTML markup; it is a "virtual" element that the browser creates and can be targeted with CSS for styling</li>
+                    <li>Pseudo-elements are indicated by a double colon (::) to distinguish them from pseudo-classes, which use a single colon</li>
+                </ul>
+
+                <h4 style="color: #0073ff; font-family: Arial, sans-serif;">Categories and common examples</h4>
+                <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <li>::before: Inserts content as the first child of the selected element</li>
+                    <li>::after: Inserts content as the last child of the selected element</li>
+                    <li>::first-letter: pseudo-element styles the first letter of the first line of a block-level element</li>
+                    <li>::first-line: This styles the first line of a block-level element</li>
+                </ul>
+
+                <img class="h" src="C:\Users\WELCOME\OneDrive\Pictures\Screenshots\Screenshot (85).png" alt="Screenshot 85">
+                </div>
+
+                <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Combinators</h3>
+                  <br>
+                   <p>Combinators are special characters or symbols used in CSS to combine multiple selectors, allowing you to select and style elements based on their position and hierarchical relationship with other elements in the HTML document</p>
+                   <br>
+                   <h4 style="color: #0073ff; font-family: Arial, sans-serif;">There are four primary types of combinators</h4>
+                   <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <li><b>Descendant combinator (space): </b>Matches elements that are descendants of a specified element</li>
+                    <li><b>Child combinator (>):</b> Matches elements that are direct children of a specified element</li>
+                    <li><b>Adjacent sibling combinator (+):</b> Matches an element that is the immediate next sibling of a specified element and shares the same parent</li>
+                    <li><b>General sibling combinator (~):</b> Matches all sibling elements that follow a specified element and share the same parent</li>
+                   </ul>
+                   <img class="i" src="C:\Users\WELCOME\OneDrive\Pictures\Screenshots\Screenshot (86).png"><br>
+                </div>
+                </div>
+                </body>
+                </html>

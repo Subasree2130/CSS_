@@ -1,0 +1,173 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.b {
+        margin-top: 30px;
+        margin-bottom: 30px;
+        display: block;
+        max-width: 100%;
+        border-radius: 8px;
+    }
+    
+    .c {
+            margin-top: 30px;
+            margin-bottom: 30px;
+            display: block;
+            max-width: 100%;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+    .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .go-home {
+           display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+}
+
+
+        .learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+
+
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Syntax and Selectors</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+
+<a class="go-home" href="syntax-pg3.html">← Go Back</a>
+<body>
+    <div class="container">
+        <div class="intro-section">
+            <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Element Selectors</h3><br>
+            <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                <li>In CSS, an element selector, also known as a type selector or tag selector.</li>
+            <li>targets all HTML elements of a specific type to apply a consistent style</li>
+            <li>It is the simplest and most direct type of selector, matching elements based on their tag name</li>
+            </ul>
+
+            <img class="b"  src="C:\Users\WELCOME\OneDrive\Pictures\Screenshots\Screenshot (79).png">
+        </div>
+
+        <div class="intro-section">
+            <h3 style="color: #0073ff; font-family: Arial, sans-serif;">ID Selectors</h3>
+            <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                <li>An ID selector is a CSS selector used to target and style a single, unique HTML element on a webpage</li>
+            <li>It is the most specific type of selector and will override styles defined by less specific selectors like element or class selectors</li>
+            <li>Select with the hash symbol(#) to call the ID Selector</li>
+            </ul>
+
+            <img class="c" src="C:\Users\WELCOME\OneDrive\Pictures\Screenshots\Screenshot (80).png" alt="CSS Example">
+
+            <a class="learn-more" href="Class(4).html">Learn More →</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+a.page-link {
+            display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+.go-home {
+           display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+}
+
+.a{
+    display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        width: 400px;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+}
+
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Cascade and Specificity</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+<a class="go-home" href="cascade(1).html">← Go Home</a>
+<body>
+      <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Specificity Calculation</h3>
+                <br>
+                <p>CSS specificity is an algorithm that browsers use to determine which CSS declarations apply to an element when multiple, conflicting rules exist. Specificity is just one part of the cascade, but it is often the deciding factor in styling conflicts</p>
+         <br> <p>The specificity is calculated as a three-column value:<b> (IDs, Classes, Elements).</b></p>
+         <br>
+         </div>
+        <div class="intro-section">
+         <h4>calculating specificity:</h4><br>
+        <p>To calculate a selector's specificity, you add points based on the types of selectors it contains. The higher the score, the more specific the selector</p>
+         <br><b>Specificity components</b>
+         
+         
+        <ul>
+            <li><b>Inline styles:</b> A style attribute applied directly to an element. These have the highest specificity and override any author styles in external stylesheets</li>
+            <p><b>Value:</b> (1,0,0,0) (a separate column with the highest precedence)</p>
+            <li><b>ID selectors:</b> Any #id selector</li>
+            <p><b>Value:</b> Add 1 to the ID column. Example: #header is (1,0,0)</p>
+            <li><b>Class, attribute, and pseudo-class selectors:</b> This includes .class, [type="text"], and :hover</li>
+            <p><b>Value:</b> Add 1 to the Class column for each selector. Example: .nav.active is (0,2,0)</p>
+            <li><b>Element and pseudo-element selectors:</b> This includes div, p, ::before, and ::after</li>
+            <p><b>Value:</b> Add 1 to the Element column for each selector. Example: p::first-line is (0,0,2)</p>
+            <li><b>The universal selector (*):</b> Has no specificity and contributes nothing to the score</li>
+            <p><b>Value:</b> (0,0,0)</p>
+        </ul>
+
+        <img class="a" src="D:\LMS\img\41624_tn_sensitivevsspecificty-02(1)1638980337680 - Copy.jpg">
+        </div>  

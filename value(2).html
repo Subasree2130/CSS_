@@ -1,0 +1,192 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+
+a.page-link {
+            display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        a.page-link:hover {
+            text-decoration: underline;
+        }
+
+        .go-home {
+           display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+}
+
+ </style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Values and Units</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+
+<a class="go-home" href="value(1).html">← Go Home</a>
+<body>
+      <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is Color Values ? </h3>
+         <br>
+         
+         <p>There are several ways to define color values in CSS, each with its own syntax and use case. These methods give developers flexible control over color, including opacity</p>
+         <br>
+         <b>Color keywords</b>
+         <br>
+         <br>
+         <p>The simplest way to specify a color is by using a keyword name. There are over 140 predefined color keywords supported in modern browsers</p>
+         <p>Syntax: color: keyword;</p>
+         <p>Example: color: tomato; or background-color: darkseagreen;</p>
+         <p>Pros: Easy to read and understand</p>
+         <p>Cons: Offers a limited selection and lacks precision</p>
+         <br>
+         </div>
+
+         <div class="intro-section">
+            <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is Color Values ?</h3>
+            <br>
+         <p>There are several ways to define color values in CSS, each with its own syntax and use case. These methods give developers flexible control over color, including opacity</p>
+         <br>
+         <b>Color keywords</b>
+         <br>
+         <br>
+         <p>The simplest way to specify a color is by using a keyword name. There are over 140 predefined color keywords supported in modern browsers</p>
+         <p>Syntax: color: keyword;</p>
+         <p>Example: color: tomato; or background-color: darkseagreen;</p>
+         <p>Pros: Easy to read and understand</p>
+         <p>Cons: Offers a limited selection and lacks precision</p>
+         <br>
+         </div>
+
+         <div class="intro-section">
+            <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is URL Values</h3>
+            <br>
+         <ul>
+            <li>In CSS, URL values are used to link to and incorporate external resources, such as images, fonts, and stylesheets, into a web page</li>
+            <li>This is accomplished using the url() function, which takes the path or address of the resource as its argument</li>
+         </ul>
+         <br>
+
+         <b>The url() function</b>
+         <br>         
+        <p>The basic syntax for the url() function is url(path_to_resource). The path can be either quoted (with single or double quotes) or unquoted, although quoting is recommended for robustness</p>
+         <br>
+        <b>Syntax examples:</b>
+         <ul>
+            <li>url('images/background.png')</li>
+            <li>url("https://example.com/assets/font.woff")</li>
+            <li>url(data:image/svg+xml;utf8)</li>
+         </ul>
+         <br>
+         <a class="learn-more" href="value(3).html">Learn More →</a>
+         </div>
+         </div>
+         </body>
+         </html>
+

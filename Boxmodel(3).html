@@ -1,0 +1,177 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+.box-model {
+        width: 300px;
+        height: auto;
+        display: block;
+        margin: 30px auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+    p{
+        padding-left: 20px;
+    }
+
+    ul{
+        padding-left: 50px;
+    }
+    .a {
+        width: 500px;
+        height: auto;
+        display: block;
+        margin: 30px auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    .learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+a.page-link {
+            display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Box Model</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+     <a class="page-link" href="#" target="_blank">Go to Cascade →</a>
+
+     <body>
+        <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is Box Model?</h3>
+                <br>
+                <p>The CSS box model is a fundamental concept that describes how HTML elements are structured and sized by the browser's rendering engine</p>
+                <br>
+                <p>It is a conceptual <b>"box" </b> that wraps around every HTML element and <b>consists of four main,</b> concentric areas</p>
+                <br>
+                <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <b>
+            <li>Content</li>
+            <li>Padding</li>            
+            <li>Margin</li>
+            <li>Border</li>
+            <li>Box Sizing</li>
+            </b>
+                </ul>
+               <img class="box-model" src="D:\web developer\CSS-Box-Model.webp" alt="CSS Box Model">
+            </div>
+
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Content</h3> 
+                <br>
+                <p>In the CSS box model, the content area is the innermost part of the box and holds the actual content of the HTML element.</p>
+                <br>
+                <h4 style="color: #0073ff; font-family: Arial, sans-serif;">Characteristics of the content area</h4>
+                <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <li> <b>Dimensions:</b> Its size is controlled by the CSS width and height properties</li>
+                    <li><b>Background:</b> The element's background color or image fills the content area and extends behind the padding</li>
+                    <li><b>Default behavior:</b> In the standard box model (box-sizing: content-box), the width and height properties explicitly set the size of the content area</li>
+                    <li><b>Alternate behavior:</b> With box-sizing: border-box, the specified width and height include the padding and border</li>
+                </ul>
+                <img class="a" src="D:\LMS\img\Screenshot (87).png" alt="Screenshot 87">
+                <a class="learn-more" href="Padding(5).html">Learn More →</a>
+    
+        </div>
+     </body>

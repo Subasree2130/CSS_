@@ -1,0 +1,191 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+
+a.page-link {
+            display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        a.page-link:hover {
+            text-decoration: underline;
+        }
+
+        .a{
+            display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        width: 500px;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        }
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Values and Units</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+
+<a class="page-link" href="" target="_blank">Go to Text Properties→</a>
+<body>
+      <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is Values and Units?</h3>
+
+                <br>
+            <p>In CSS, values and units are the essential components that define the size, color, timing, and other properties of HTML elements. </p>
+            <p>A value is the specific setting for a CSS property, and a unit is the measurement system for that value</p>
+            <br>
+
+            <b>Values and Units have 7 main category :</b>
+            <br>
+        
+        <br>
+        <ol>
+            <li>Absolute Units</li>
+            <li>Relative Units</li>
+            <li>Color Values</li>
+            <li>URL Values</li>
+            <li>Keyword Values</li>
+            <li>calc() function</li>
+            <li>Custom Properties (CSS Variables)</li>
+        </ol>
+
+        <img class="a" src="D:\LMS\img\Screenshot (92).png">
+        </div>
+
+         <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">What is Relative Units ?</h3>
+                <br>
+        <ul>
+            <li>Relative units in CSS are measurements that are based on another length value, making them flexible and dynamic</li>
+            <li>Unlike absolute units like pixels (px), which are fixed, relative units are ideal for creating responsive and scalable designs that adapt to different screen sizes and user preferences. </li>
+        </ul>
+         <br>
+        <b>Font-relative units</b>
+        <br>
+        <br>
+        <p>These units are based on the size of a font, allowing for scalable typography and spacing.</p>
+        <b class="s">em :</b>
+        <ul>
+            <li><b>Relative to:</b>The font-size of the parent element.</li>
+            <li><b>Behavior:</b>When elements are nested, the size can compound, making it harder to predict the final size</li>
+            <li><b>Use case: </b>Excellent for components where you want a child's sizing (e.g., padding or margin) to scale proportionally with its own inherited text size.</li>
+        </ul>
+        <br>
+
+         <b class="r">rem :</b>
+         <ul>
+            <li><b>Relative to:</b> The font-size of the root <b>html</b> element</li>
+            <li><b>Behavior: </b>Provides consistent and predictable sizing across the entire document because it is not affected by nesting</li>
+            <li><b>Use case: </b> Ideal for controlling the base font size and for global styling where consistent scaling is desired</li>
+         </ul>
+         <br>
+        
+         <a class="learn-more" href="value(2).html">Learn More →</a>
+         </div>
+         </div>
+         </body>
+         </html>

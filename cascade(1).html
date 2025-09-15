@@ -1,0 +1,188 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.a{
+    display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        width: 600px;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+}
+
+.b{
+    display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        width: 500px;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+
+a.page-link {
+            display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        a.page-link:hover {
+            text-decoration: underline;
+        }
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Cascade and Specificity</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+
+<a class="page-link" href="value(1).html" target="_blank">Go to values & units→</a>
+<body>
+      <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Cascade Order</h3>
+                   <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <li>The CSS Cascade Order is the algorithm used by browsers to determine which CSS rules apply to an element when multiple, conflicting declarations exist</li>
+                    <li>The browser sorts competing declarations based on five criteria, with each step taking precedence over </li>
+                   </ul>
+
+                   <img class="a"  src="D:\LMS\img\Screenshot (90).png">
+                   </div>
+
+
+                   <div class="intro-section">
+                   <h4 style="color: #0073ff; font-family: Arial, sans-serif;">Characteristics of the Cascade order</h4>
+                   <br>
+                   <ol>
+                    <li><b> Importance and origin</b></li>   
+                    <br>
+                    <p>This is the most critical and first step, which sorts declarations based on their source (like a browser's default settings or a website's custom style) and whether the !important rule is used</p>
+                    <br>
+                    <p>The precedence order, from highest to lowest</p>
+                    <ul>
+                      <li>Transitions: These have the highest priority and override everything else</li>
+                      <li>!important declarations: This rule inverts the normal order of precedence</li>
+                      <li>Animations: Running CSS animations override normal (non-!important) declarations from any origin</li>
+                      <li>Normal styles: For regular declarations</li>
+                    </ul>
+
+                    <li><b>Cascade layers</b></li><br>
+                   </ol>
+                   <p>Introduced in recent CSS specifications, cascade layers (@layer) allow developers to create explicit layers of precedence.</p><br>
+                   <p><b>Cascade Layer has main 2 layers:</b></p>
+                   <br>
+                     <ul>
+                       <li>Normal layers: For normal declarations, unlayered styles have higher precedence than any layered styles. Within layers, precedence is determined by the order they are created—later layers override earlier ones</li>
+                       <li>Important layers: For !important declarations, the precedence is inverted. An important declaration in the first layer overrides important styles in later layers or unlayered important styles</li>
+                      </ul>
+
+                      <img class="b" src="D:\LMS\img\Screenshot (32) - Copy.png">
+
+                      <a class="learn-more" href="cascade(2).html">Learn More →</a>
+                      </div>
+                      </div>
+                      </body>
+                      </html>
+                      

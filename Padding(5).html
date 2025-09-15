@@ -1,0 +1,189 @@
+<style>
+   
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #f9f7f5, #e0f7fa);
+            color: #333;
+        }
+
+        .main-nav {
+    background: linear-gradient(to right, #0f2027, #2c5364); /* Deep blue gradient */
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-title {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar li a:hover {
+    color: #ffcc70; /* Soft gold hover */
+}
+
+.intro-section {
+    background: linear-gradient(to right, #e0f7fa, #f9f7f5);
+    border-left: 6px solid #0d6efd;
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    max-width: 900px;
+    transition: transform 0.3s ease;
+}
+
+.intro-section:hover {
+    transform: translateY(-5px);
+}
+
+.intro-section h2 {
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+.intro-section ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #0d6efd;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.learn-more:hover {
+    border-color: #0d6efd;
+}
+a.page-link {
+            display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        p{
+            padding-left: 20px;
+        }
+
+        .b {
+        display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        max-width: 300px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    .c {
+        display: block;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        width: 300px;
+        height: auto;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+    .go-home {
+           display: block;
+            text-align: right;
+            margin: 20px 40px;
+            font-weight: 500;
+            color: #0d6efd;
+            text-decoration: none;
+}
+</style>
+
+<html>
+    <nav class="main-nav">
+    <div class="nav-title">Box Model</div>
+    <ul class="navbar">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Sign Up</a></li>
+    </ul>
+</nav>
+<a class="go-home" href="CSS index.html">← Go back</a>
+
+<body>
+      <div class="container">
+            <div class="intro-section">
+                <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Padding</h3>
+                <br>
+                <p>In the CSS box model, padding is the transparent space between an element's content and its border</p>
+                <br>
+                <p> It provides internal spacing within the box, effectively creating a cushion that pushes the content away from the edges</p>
+                <br>
+
+                <h4 style="color: #0073ff; font-family: Arial, sans-serif;">characteristics of padding</h4>
+                <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <li><b>Location:</b> Padding sits between the content and the border</li>
+                    <li><b>Visual appearance:</b> The padding area inherits the element's background color or image, so it is not visible as an empty space</li>
+                    <li><b>Effect on size:</b> By default (box-sizing: content-box), padding adds to an element's total width and height</li>
+                    <li><b>Purpose:</b> Padding is useful for creating visual breathing room inside an element, which improves readability and separates the content from the border</li>
+                
+            </ul>
+            <img class="b" src="D:\web developer\CSS-Padding.jpg" alt="CSS Padding">
+            </div>
+
+            <div class="intro-section">
+                 <h3 style="color: #0073ff; font-family: Arial, sans-serif;">Margin</h3>
+                 <br>
+                 <p>In the CSS box model, margin is the outermost, transparent space that creates a gap around an element, separating it from other adjacent elements and the edge of its container</p>
+                 <br>
+                <p>Unlike padding, which adds space inside the element, margin adds space outside the element's border</p> 
+                <br>
+                <h4 style="color: #0073ff; font-family: Arial, sans-serif;">characteristics of margin</h4>
+                <ul style="font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333;">
+                    <li><b>Location:</b> Margin is the transparent space outside of the element's border</li>
+                    <li><b>Visual appearance:</b>The margin area is always transparent and does not take on the element's background color or image</li>
+                    <li><b>Effect on size: </b>Margin does not contribute to the element's actual width and height, but it does affect the total space the element occupies in the layout</li>
+                    <li><b>Negative values:</b> You can use negative values for margins to pull elements closer together or cause them to overlap</li>
+                </ul>
+                <img class="c" src="C:\Users\WELCOME\OneDrive\Pictures\Screenshots\Screenshot (88).png" alt="Screenshot 88">
+                <a class="learn-more" href="Border(6).html">Learn More →</a>
+            </div>
+            </div>
+            </body>
+            </html>
+        
